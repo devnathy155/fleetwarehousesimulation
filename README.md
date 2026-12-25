@@ -24,9 +24,9 @@ docs/                Design documentation
 diagram/             Existing UML diagrams
 ```
 
-The module names currently provide a clean foundation only. Business classes,
-simulation behaviour and the UML-defined interfaces will be implemented in
-later phases after the diagrams have been reviewed in detail.
+Phase 2 now defines the four requested enumerations and an immutable
+`GridCell` value object. The remaining business classes, simulation behaviour
+and UML-defined interfaces will be implemented in later phases.
 
 ## Environment setup
 
@@ -69,16 +69,38 @@ not implemented in Phase 1.
 ## Development status
 
 Phase 1 is complete: environment verification, project scaffolding, initial
-documentation and local Git setup. The simulation is not functional yet.
+documentation and local Git setup. Phase 2 is complete for the requested
+enumerations, immutable `GridCell` model and focused unit tests. The simulation
+is not functional yet.
 
 ## Testing
 
-Automated tests are pending. For the current foundation validation, run:
+Run the standard-library test suite with:
 
 ```powershell
-python -c "import warehouse_sim; print(warehouse_sim.__version__)"
-python -m warehouse_sim
+python -m unittest discover -s tests -v
 ```
+
+Coverage measurement is not configured in this phase. If a permitted coverage
+tool is installed later, it can be run against the same test suite.
+
+The Phase 2 tests cover enumeration membership, valid and invalid `GridCell`
+construction, coordinate retrieval, walkability, immutability, equality and
+hashing.
+
+## Phase 2 design notes
+
+The supplied UML class diagram shows `GridCell` attributes `x`, `y`,
+`cell_route: Cell` and `cell_type: CellType`; the Phase 2 requirement specifies
+only `x`, `y` and `cell_type`. The implementation follows the Phase 2
+requirement and does not introduce the unconfirmed `cell_route` attribute.
+The UML also contains several spelling and naming inconsistencies elsewhere;
+the diagrams remain unchanged for review.
+
+`GridCell.is_walkable()` describes static cell availability only. Shelf and
+blocked cells are unavailable; floor, charging-dock and narrow-aisle cells are
+generally enterable. Robot-specific restrictions and temporary occupancy are
+not stored in a cell and will be handled by later movement logic.
 
 ## Design evidence
 
