@@ -1,0 +1,11 @@
+{
+  "name": "larger-warehouse",
+  "warehouse": {"width": 3, "height": 3, "cells": [
+    {"x": 0, "y": 0, "type": "charging_dock"}, {"x": 0, "y": 1, "type": "floor"}, {"x": 0, "y": 2, "type": "floor"},
+    {"x": 1, "y": 0, "type": "floor"}, {"x": 1, "y": 1, "type": "shelf"}, {"x": 1, "y": 2, "type": "narrow_aisle"},
+    {"x": 2, "y": 0, "type": "floor"}, {"x": 2, "y": 1, "type": "blocked"}, {"x": 2, "y": 2, "type": "floor"}
+  ], "charging_docks": [[0, 0]]},
+  "robots": [{"id": "picker-1", "type": "picker", "position": [2, 2], "battery": 80}],
+  "orders": [{"id": "large-order", "pickup": [2, 2], "delivery": [0, 2], "load_size": "small", "created_tick": 0}],
+  "simulation": {"random_seed": 9, "max_ticks": 200}
+}

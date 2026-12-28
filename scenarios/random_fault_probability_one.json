@@ -1,0 +1,10 @@
+{
+  "name": "random-fault-probability-one",
+  "warehouse": {"width": 2, "height": 1, "cells": [
+    {"x": 0, "y": 0, "type": "charging_dock"}, {"x": 1, "y": 0, "type": "floor"}
+  ], "charging_docks": [[0, 0]]},
+  "random_faults": {"probability": 1.0},
+  "robots": [{"id": "picker-1", "type": "picker", "position": [1, 0], "battery": 80}],
+  "orders": [],
+  "simulation": {"random_seed": 42, "max_ticks": 5}
+}

@@ -1,0 +1,11 @@
+{
+  "name": "eco-robot-basic",
+  "warehouse": {"width": 3, "height": 2, "cells": [
+    {"x": 0, "y": 0, "type": "charging_dock"}, {"x": 0, "y": 1, "type": "floor"},
+    {"x": 1, "y": 0, "type": "floor"}, {"x": 1, "y": 1, "type": "floor"},
+    {"x": 2, "y": 0, "type": "floor"}, {"x": 2, "y": 1, "type": "floor"}
+  ], "charging_docks": [[0, 0]]},
+  "robots": [{"id": "eco-1", "type": "eco", "position": [1, 1], "battery": 80}],
+  "orders": [{"id": "eco-order", "pickup": [1, 1], "delivery": [0, 0], "load_size": "small"}],
+  "simulation": {"random_seed": 11, "max_ticks": 50}
+}

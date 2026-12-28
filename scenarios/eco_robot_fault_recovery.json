@@ -1,0 +1,12 @@
+{
+  "name": "eco-robot-fault-recovery",
+  "warehouse": {"width": 2, "height": 2, "cells": [
+    {"x": 0, "y": 0, "type": "charging_dock"}, {"x": 0, "y": 1, "type": "floor"},
+    {"x": 1, "y": 0, "type": "floor"}, {"x": 1, "y": 1, "type": "floor"}
+  ], "charging_docks": [[0, 0]]},
+  "robots": [{"id": "eco-1", "type": "eco", "position": [1, 1], "battery": 60}],
+  "orders": [{"id": "eco-recovery-order", "pickup": [0, 1], "delivery": [0, 0], "load_size": "small"}],
+  "faults": [{"robot_id": "eco-1", "tick": 1, "reason": "sensor fault"}],
+  "recoveries": [{"robot_id": "eco-1", "tick": 2}],
+  "simulation": {"random_seed": 16, "max_ticks": 50}
+}

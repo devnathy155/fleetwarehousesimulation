@@ -1,0 +1,11 @@
+{
+  "name": "fault-recovery",
+  "warehouse": {"width": 2, "height": 2, "cells": [
+    {"x": 0, "y": 0, "type": "charging_dock"}, {"x": 0, "y": 1, "type": "floor"},
+    {"x": 1, "y": 0, "type": "floor"}, {"x": 1, "y": 1, "type": "floor"}
+  ], "charging_docks": [[0, 0]]},
+  "robots": [{"id": "picker-1", "type": "picker", "position": [1, 1], "battery": 60}],
+  "orders": [{"id": "fault-order", "pickup": [1, 0], "delivery": [0, 0], "load_size": "small", "created_tick": 0}],
+  "faults": [{"robot_id": "picker-1", "tick": 0, "reason": "sensor fault"}],
+  "simulation": {"random_seed": 6, "max_ticks": 80}
+}

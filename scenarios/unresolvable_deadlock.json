@@ -1,0 +1,15 @@
+{
+  "name": "unresolvable-deadlock",
+  "warehouse": {"width": 2, "height": 1, "cells": [
+    {"x": 0, "y": 0, "type": "charging_dock"}, {"x": 1, "y": 0, "type": "floor"}
+  ], "charging_docks": [[0, 0]]},
+  "robots": [
+    {"id": "first", "type": "picker", "position": [0, 0], "battery": 90},
+    {"id": "second", "type": "picker", "position": [1, 0], "battery": 90}
+  ],
+  "orders": [
+    {"id": "first-order", "pickup": [1, 0], "delivery": [0, 0], "load_size": "small", "created_tick": 0},
+    {"id": "second-order", "pickup": [0, 0], "delivery": [1, 0], "load_size": "small", "created_tick": 0}
+  ],
+  "simulation": {"random_seed": 8, "max_ticks": 20}
+}
