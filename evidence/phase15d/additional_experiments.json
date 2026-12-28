@@ -1,0 +1,101 @@
+{
+  "charging_contention": {
+    "charging_completed": 2,
+    "charging_started": 2,
+    "dock_reservations_remaining": {},
+    "log_sha256": "0228f4c45b2f7686fb0eb81b741c452766fe29ccb78c0828017ed5350f2ba036",
+    "statistics": {
+      "charging_events": 2,
+      "deadlocks_detected": 1,
+      "deadlocks_resolved": 1,
+      "deadlocks_unresolved": 0,
+      "delivered_orders": 1,
+      "drone_scans": 0,
+      "faults_processed": 0,
+      "faults_recovered": 0,
+      "random_faults": 0,
+      "scanned_cells": 0,
+      "scenario_name": "phase15d-charging-contention",
+      "scheduled_faults": 0,
+      "termination_reason": "maximum_ticks_reached",
+      "total_orders": 2,
+      "total_ticks": 100,
+      "undelivered_orders": 1
+    }
+  },
+  "deadlocks": [
+    {
+      "log_sha256": "bac150f49caa7e34a95bf092d90b539ba2085c7d3ca420d7f8c820b7bb943e9a",
+      "scenario": "recoverable_deadlock",
+      "statistics": {
+        "charging_events": 0,
+        "deadlocks_detected": 1,
+        "deadlocks_resolved": 1,
+        "deadlocks_unresolved": 0,
+        "delivered_orders": 2,
+        "drone_scans": 0,
+        "faults_processed": 0,
+        "faults_recovered": 0,
+        "random_faults": 0,
+        "scanned_cells": 0,
+        "scenario_name": "recoverable-deadlock",
+        "scheduled_faults": 0,
+        "termination_reason": "all_orders_delivered",
+        "total_orders": 2,
+        "total_ticks": 7,
+        "undelivered_orders": 0
+      }
+    },
+    {
+      "log_sha256": "3837df5e32a311811a7618b66526cd46c382c85f4f0c272ed7c48fc3bc53335f",
+      "scenario": "unresolvable_deadlock",
+      "statistics": {
+        "charging_events": 0,
+        "deadlocks_detected": 1,
+        "deadlocks_resolved": 0,
+        "deadlocks_unresolved": 1,
+        "delivered_orders": 0,
+        "drone_scans": 0,
+        "faults_processed": 0,
+        "faults_recovered": 0,
+        "random_faults": 0,
+        "scanned_cells": 0,
+        "scenario_name": "unresolvable-deadlock",
+        "scheduled_faults": 0,
+        "termination_reason": "unresolvable_deadlock",
+        "total_orders": 2,
+        "total_ticks": 2,
+        "undelivered_orders": 2
+      }
+    }
+  ],
+  "energy": [
+    {
+      "comparison": [
+        {
+          "delivery_completion_tick": 21,
+          "energy_consumed": 20,
+          "final_battery": 80,
+          "initial_battery": 100,
+          "orders_delivered": 1,
+          "robot_type": "PickerRobot",
+          "successful_movements": 20,
+          "termination_reason": "all_orders_delivered",
+          "ticks": 22
+        },
+        {
+          "delivery_completion_tick": 21,
+          "energy_consumed": 10.0,
+          "final_battery": 90.0,
+          "initial_battery": 100,
+          "orders_delivered": 1,
+          "robot_type": "EcoRobot",
+          "successful_movements": 20,
+          "termination_reason": "all_orders_delivered",
+          "ticks": 22
+        }
+      ],
+      "measured_reduction_percent": 50.0
+    }
+  ]
+}

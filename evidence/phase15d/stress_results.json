@@ -1,0 +1,688 @@
+{
+  "fault_tolerance": [
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 39.667,
+        "ForkliftRobot": 30.167,
+        "PickerRobot": 42.4
+      },
+      "charging_events": 3,
+      "deadlocks_detected": 6,
+      "deadlocks_resolved": 6,
+      "deadlocks_unresolved": 0,
+      "delivered": 14,
+      "duration_ms": 484.54,
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "a1eb2aa72a9400571e722075fcf3da93df6e9c124ffcfcfbf5192ff596fde9d8",
+      "movements": 563,
+      "orders": 25,
+      "peak_traced_bytes": 0,
+      "probability": 0.0,
+      "recoveries": 0,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-25o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 125,
+      "undelivered": 11
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 63.6,
+        "ForkliftRobot": 28,
+        "PickerRobot": 53.25
+      },
+      "charging_events": 1,
+      "deadlocks_detected": 4,
+      "deadlocks_resolved": 4,
+      "deadlocks_unresolved": 0,
+      "delivered": 15,
+      "duration_ms": 491.128,
+      "faults": 19,
+      "grid": "20x20",
+      "invariants": {
+        "passed": false,
+        "violations": [
+          "charging reservations remain at termination"
+        ]
+      },
+      "log_sha256": "9327df164e25b04b4900e932385a2676d2c25f911147a0447e1749e3ca8cb7fa",
+      "movements": 523,
+      "orders": 25,
+      "peak_traced_bytes": 0,
+      "probability": 0.02,
+      "recoveries": 18,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-25o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 125,
+      "undelivered": 10
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 55.778,
+        "ForkliftRobot": 26.2,
+        "PickerRobot": 57.4
+      },
+      "charging_events": 2,
+      "deadlocks_detected": 8,
+      "deadlocks_resolved": 8,
+      "deadlocks_unresolved": 0,
+      "delivered": 19,
+      "duration_ms": 588.149,
+      "faults": 42,
+      "grid": "20x20",
+      "invariants": {
+        "passed": false,
+        "violations": [
+          "charging reservations remain at termination"
+        ]
+      },
+      "log_sha256": "3b8d9a7df851c4182f36591710c59a584f29d2235bc8f48874fc09b5a54efc84",
+      "movements": 516,
+      "orders": 25,
+      "peak_traced_bytes": 0,
+      "probability": 0.05,
+      "recoveries": 41,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-25o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 125,
+      "undelivered": 6
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 67.143,
+        "ForkliftRobot": 37.333,
+        "PickerRobot": 90.625
+      },
+      "charging_events": 2,
+      "deadlocks_detected": 5,
+      "deadlocks_resolved": 5,
+      "deadlocks_unresolved": 0,
+      "delivered": 18,
+      "duration_ms": 317.076,
+      "faults": 86,
+      "grid": "20x20",
+      "invariants": {
+        "passed": false,
+        "violations": [
+          "charging reservations remain at termination"
+        ]
+      },
+      "log_sha256": "5b2afe0859eaee23924333203bd1b8f4c1f1d18c4ea96ef5dcc5e1ae2362a04a",
+      "movements": 502,
+      "orders": 25,
+      "peak_traced_bytes": 0,
+      "probability": 0.1,
+      "recoveries": 83,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-25o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 125,
+      "undelivered": 7
+    }
+  ],
+  "metadata": {
+    "machine": "AMD64",
+    "memory_scope": "peak traced Python allocations from tracemalloc; not process RSS",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "python": "3.11.9",
+    "repetitions": 3,
+    "timing_scope": "SimulationEngine execution; excludes scenario construction and file logging"
+  },
+  "scalability": [
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 3.5,
+        "ForkliftRobot": 4.5,
+        "PickerRobot": 14
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered": 5,
+      "duration_ms": 6.306,
+      "experiment": "warehouse_size",
+      "faults": 0,
+      "grid": "5x5",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "cb6b80ff45c0bdf56036d33ccd0d83699091fc743535f8df79370c4b16b91b67",
+      "max_duration_ms": 6.495,
+      "median_duration_ms": 6.306,
+      "min_duration_ms": 4.532,
+      "movements": 22,
+      "orders": 5,
+      "peak_traced_bytes": 30504,
+      "recoveries": 0,
+      "repetitions": 3,
+      "robots": 8,
+      "scenario": "phase15d-5x5-8r-5o",
+      "termination_reason": "all_orders_delivered",
+      "ticks": 15,
+      "undelivered": 0
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 3,
+        "ForkliftRobot": 39
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered": 3,
+      "duration_ms": 23.641,
+      "experiment": "warehouse_size",
+      "faults": 0,
+      "grid": "10x10",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "74583d3c2ab0e363b4b422689828982101d12725c4055c2e0feeb04f0486ced0",
+      "max_duration_ms": 24.027,
+      "median_duration_ms": 23.641,
+      "min_duration_ms": 21.364,
+      "movements": 63,
+      "orders": 5,
+      "peak_traced_bytes": 135696,
+      "recoveries": 0,
+      "repetitions": 3,
+      "robots": 8,
+      "scenario": "phase15d-10x10-8r-5o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 60,
+      "undelivered": 2
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 2,
+        "ForkliftRobot": 8,
+        "PickerRobot": 36
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered": 3,
+      "duration_ms": 49.061,
+      "experiment": "warehouse_size",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "813c05e14d01483ba22ba6a1a9d6609798d129b888134b97dee8d70d698e1cc0",
+      "max_duration_ms": 49.061,
+      "median_duration_ms": 47.141,
+      "min_duration_ms": 46.863,
+      "movements": 94,
+      "orders": 5,
+      "peak_traced_bytes": 184736,
+      "recoveries": 0,
+      "repetitions": 3,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-5o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 60,
+      "undelivered": 2
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 2,
+        "ForkliftRobot": 8,
+        "PickerRobot": 56
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered": 3,
+      "duration_ms": 76.0,
+      "experiment": "warehouse_size",
+      "faults": 0,
+      "grid": "30x30",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "b6e26b60b0f8ed25899e30c220e175541dd59cab5a999bc7dd56ca3a439134d4",
+      "max_duration_ms": 81.23,
+      "median_duration_ms": 79.637,
+      "min_duration_ms": 76.0,
+      "movements": 114,
+      "orders": 5,
+      "peak_traced_bytes": 235408,
+      "recoveries": 0,
+      "repetitions": 3,
+      "robots": 8,
+      "scenario": "phase15d-30x30-8r-5o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 60,
+      "undelivered": 2
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 6,
+        "ForkliftRobot": 2,
+        "PickerRobot": 39
+      },
+      "charging_events": 2,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered": 8,
+      "duration_ms": 185.265,
+      "experiment": "fleet_size",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "5e376ee120c5f75572ba77d9ed2445a1278e78f84b814ada0206ff0035fdfc92",
+      "max_duration_ms": 185.265,
+      "median_duration_ms": 185.265,
+      "min_duration_ms": 185.265,
+      "movements": 281,
+      "orders": 25,
+      "peak_traced_bytes": 560744,
+      "recoveries": 0,
+      "repetitions": 1,
+      "robots": 4,
+      "scenario": "phase15d-20x20-4r-25o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 125,
+      "undelivered": 17
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 39.667,
+        "ForkliftRobot": 30.167,
+        "PickerRobot": 42.4
+      },
+      "charging_events": 3,
+      "deadlocks_detected": 6,
+      "deadlocks_resolved": 6,
+      "deadlocks_unresolved": 0,
+      "delivered": 14,
+      "duration_ms": 461.612,
+      "experiment": "fleet_size",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "899c0eeb31c150087da17d0b7c53c610e2fd5969e449eff229fdca11a0c38052",
+      "max_duration_ms": 461.612,
+      "median_duration_ms": 461.612,
+      "min_duration_ms": 461.612,
+      "movements": 563,
+      "orders": 25,
+      "peak_traced_bytes": 1021296,
+      "recoveries": 0,
+      "repetitions": 1,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-25o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 125,
+      "undelivered": 11
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 24.571,
+        "ForkliftRobot": 22.556,
+        "PickerRobot": 19.5
+      },
+      "charging_events": 2,
+      "deadlocks_detected": 14,
+      "deadlocks_resolved": 14,
+      "deadlocks_unresolved": 0,
+      "delivered": 20,
+      "duration_ms": 1292.034,
+      "experiment": "fleet_size",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "f807c45b7ea5c4e8fd36d334b00c4f9bae1e299e22d320467c6897a87a222de1",
+      "max_duration_ms": 1292.034,
+      "median_duration_ms": 1292.034,
+      "min_duration_ms": 1292.034,
+      "movements": 654,
+      "orders": 25,
+      "peak_traced_bytes": 1515840,
+      "recoveries": 0,
+      "repetitions": 1,
+      "robots": 16,
+      "scenario": "phase15d-20x20-16r-25o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 125,
+      "undelivered": 5
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 8.4,
+        "ForkliftRobot": 13.556,
+        "PickerRobot": 17.375
+      },
+      "charging_events": 1,
+      "deadlocks_detected": 7,
+      "deadlocks_resolved": 7,
+      "deadlocks_unresolved": 0,
+      "delivered": 22,
+      "duration_ms": 1158.305,
+      "experiment": "fleet_size",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": false,
+        "violations": [
+          "charging reservations remain at termination"
+        ]
+      },
+      "log_sha256": "88c3499a0781442e58448d1cdd53c1dc93a0655ce21ba5370a52ad20aca1cdac",
+      "max_duration_ms": 1158.305,
+      "median_duration_ms": 1158.305,
+      "min_duration_ms": 1158.305,
+      "movements": 462,
+      "orders": 25,
+      "peak_traced_bytes": 1455288,
+      "recoveries": 0,
+      "repetitions": 1,
+      "robots": 24,
+      "scenario": "phase15d-20x20-24r-25o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 125,
+      "undelivered": 3
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 5,
+        "ForkliftRobot": 8,
+        "PickerRobot": 13
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 1,
+      "deadlocks_resolved": 1,
+      "deadlocks_unresolved": 0,
+      "delivered": 6,
+      "duration_ms": 129.571,
+      "experiment": "order_workload",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "1beed980f519ea68e6ef4e445f35281a31dd999f50c8d3f08e2b1bac7de32c86",
+      "max_duration_ms": 129.571,
+      "median_duration_ms": 124.587,
+      "min_duration_ms": 121.302,
+      "movements": 218,
+      "orders": 10,
+      "peak_traced_bytes": 305760,
+      "recoveries": 0,
+      "repetitions": 3,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-10o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 60,
+      "undelivered": 4
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 5,
+        "ForkliftRobot": 20.4,
+        "PickerRobot": 35.75
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 2,
+      "deadlocks_resolved": 2,
+      "deadlocks_unresolved": 0,
+      "delivered": 11,
+      "duration_ms": 102.724,
+      "experiment": "order_workload",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "96a120cb4df3a2dc6a333ee4ff8c35c46d3e388959f522f49c979ad14eec890b",
+      "max_duration_ms": 159.318,
+      "median_duration_ms": 102.724,
+      "min_duration_ms": 95.837,
+      "movements": 357,
+      "orders": 15,
+      "peak_traced_bytes": 487544,
+      "recoveries": 0,
+      "repetitions": 3,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-15o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 75,
+      "undelivered": 4
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 5,
+        "ForkliftRobot": 30.167,
+        "PickerRobot": 42.4
+      },
+      "charging_events": 1,
+      "deadlocks_detected": 4,
+      "deadlocks_resolved": 4,
+      "deadlocks_unresolved": 0,
+      "delivered": 13,
+      "duration_ms": 227.024,
+      "experiment": "order_workload",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": false,
+        "violations": [
+          "charging reservations remain at termination"
+        ]
+      },
+      "log_sha256": "dc1b16b6a1f368afc84fcbb289c2c328d6aa8fb2fc4c7369f811c937550dff9c",
+      "max_duration_ms": 227.024,
+      "median_duration_ms": 227.024,
+      "min_duration_ms": 227.024,
+      "movements": 495,
+      "orders": 20,
+      "peak_traced_bytes": 832632,
+      "recoveries": 0,
+      "repetitions": 1,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-20o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 100,
+      "undelivered": 7
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 39.667,
+        "ForkliftRobot": 30.167,
+        "PickerRobot": 42.4
+      },
+      "charging_events": 3,
+      "deadlocks_detected": 6,
+      "deadlocks_resolved": 6,
+      "deadlocks_unresolved": 0,
+      "delivered": 14,
+      "duration_ms": 870.561,
+      "experiment": "order_workload",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "84c4bb626ff949d9f399e727d6aa1d114d38407b902d2c32da9d60982a41abf8",
+      "max_duration_ms": 870.561,
+      "median_duration_ms": 870.561,
+      "min_duration_ms": 870.561,
+      "movements": 563,
+      "orders": 25,
+      "peak_traced_bytes": 1020920,
+      "recoveries": 0,
+      "repetitions": 1,
+      "robots": 8,
+      "scenario": "phase15d-20x20-8r-25o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 125,
+      "undelivered": 11
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 3,
+        "ForkliftRobot": 19,
+        "PickerRobot": 4
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered": 5,
+      "duration_ms": 12.926,
+      "experiment": "combined_stress",
+      "faults": 0,
+      "grid": "5x5",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "d778afaa1d8cf3d11f9d7bd1e7554fdeb357be0f5863a43797c2e4142f095c73",
+      "max_duration_ms": 12.926,
+      "median_duration_ms": 11.983,
+      "min_duration_ms": 11.717,
+      "movements": 40,
+      "orders": 5,
+      "peak_traced_bytes": 49640,
+      "recoveries": 0,
+      "repetitions": 3,
+      "robots": 4,
+      "scenario": "phase15d-5x5-4r-5o",
+      "termination_reason": "all_orders_delivered",
+      "ticks": 41,
+      "undelivered": 0
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 6,
+        "ForkliftRobot": 20.333,
+        "PickerRobot": 29.5
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 1,
+      "deadlocks_resolved": 1,
+      "deadlocks_unresolved": 0,
+      "delivered": 9,
+      "duration_ms": 48.654,
+      "experiment": "combined_stress",
+      "faults": 0,
+      "grid": "10x10",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "ebcc311ae62b3334449473f1cc0d43480400a1ff9c1ce2d12a0713c78e4d4d85",
+      "max_duration_ms": 48.654,
+      "median_duration_ms": 45.881,
+      "min_duration_ms": 45.093,
+      "movements": 107,
+      "orders": 10,
+      "peak_traced_bytes": 180424,
+      "recoveries": 0,
+      "repetitions": 3,
+      "robots": 8,
+      "scenario": "phase15d-10x10-8r-10o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 60,
+      "undelivered": 1
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 3.333,
+        "ForkliftRobot": 5,
+        "PickerRobot": 17
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 6,
+      "deadlocks_resolved": 6,
+      "deadlocks_unresolved": 0,
+      "delivered": 12,
+      "duration_ms": 206.347,
+      "experiment": "combined_stress",
+      "faults": 0,
+      "grid": "20x20",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "4b207dd35f056d927571405ee24e927f5d2c9cab5200ad09e9ab44b991be4da2",
+      "max_duration_ms": 206.347,
+      "median_duration_ms": 206.347,
+      "min_duration_ms": 206.347,
+      "movements": 212,
+      "orders": 15,
+      "peak_traced_bytes": 576016,
+      "recoveries": 0,
+      "repetitions": 1,
+      "robots": 16,
+      "scenario": "phase15d-20x20-16r-15o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 75,
+      "undelivered": 3
+    },
+    {
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 6.5,
+        "ForkliftRobot": 10.6,
+        "PickerRobot": 15.714
+      },
+      "charging_events": 2,
+      "deadlocks_detected": 7,
+      "deadlocks_resolved": 7,
+      "deadlocks_unresolved": 0,
+      "delivered": 14,
+      "duration_ms": 1454.406,
+      "experiment": "combined_stress",
+      "faults": 0,
+      "grid": "30x30",
+      "invariants": {
+        "passed": true,
+        "violations": []
+      },
+      "log_sha256": "629fcb6aaaa361696b6a58cae40f424a4675538bef4fe34bd990f93bb8400650",
+      "max_duration_ms": 1454.406,
+      "median_duration_ms": 1454.406,
+      "min_duration_ms": 1454.406,
+      "movements": 628,
+      "orders": 20,
+      "peak_traced_bytes": 1441632,
+      "recoveries": 0,
+      "repetitions": 1,
+      "robots": 24,
+      "scenario": "phase15d-30x30-24r-20o",
+      "termination_reason": "maximum_ticks_reached",
+      "ticks": 100,
+      "undelivered": 6
+    }
+  ]
+}

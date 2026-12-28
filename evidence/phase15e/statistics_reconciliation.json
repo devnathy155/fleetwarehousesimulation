@@ -1,0 +1,162 @@
+[
+  {
+    "event_counts": {
+      "battery_consumed": 2,
+      "movement_approved": 2,
+      "movement_completed": 2,
+      "movement_requested": 4,
+      "order_assigned": 1,
+      "order_delivered": 1,
+      "package_picked_up": 1,
+      "simulation_started": 1,
+      "simulation_terminated": 1,
+      "tick_started": 4
+    },
+    "reconciles": {
+      "charging": true,
+      "deadlocks": true,
+      "delivered": true,
+      "faults": true,
+      "orders": true,
+      "recoveries": true,
+      "undelivered": true
+    },
+    "report": {
+      "active_orders": [],
+      "average_delivery_time_by_robot_type": {
+        "PickerRobot": 3.0
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered_orders": 1,
+      "drone_scans": 0,
+      "effective_seed": 1,
+      "faults_processed": 0,
+      "faults_recovered": 0,
+      "final_robots": [
+        {
+          "battery": 78,
+          "position": [
+            0,
+            0
+          ],
+          "robot_id": "picker-1",
+          "state": "idle",
+          "type": "PickerRobot"
+        }
+      ],
+      "pending_orders": [],
+      "random_faults": 0,
+      "scanned_cells": 0,
+      "scenario_name": "basic-warehouse",
+      "scheduled_faults": 0,
+      "termination_reason": "all_orders_delivered",
+      "total_orders": 1,
+      "total_ticks": 4,
+      "undelivered_orders": 0
+    },
+    "scenario": "scenarios/basic_warehouse.json",
+    "statistics": {
+      "charging_events": 0,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered_orders": 1,
+      "drone_scans": 0,
+      "faults_processed": 0,
+      "faults_recovered": 0,
+      "random_faults": 0,
+      "scanned_cells": 0,
+      "scenario_name": "basic-warehouse",
+      "scheduled_faults": 0,
+      "termination_reason": "all_orders_delivered",
+      "total_orders": 1,
+      "total_ticks": 4,
+      "undelivered_orders": 0
+    }
+  },
+  {
+    "event_counts": {
+      "battery_consumed": 2,
+      "fault_detected": 1,
+      "movement_approved": 2,
+      "movement_completed": 2,
+      "movement_requested": 4,
+      "order_assigned": 2,
+      "order_delivered": 1,
+      "order_requeued": 1,
+      "package_picked_up": 1,
+      "robot_faulted": 1,
+      "robot_recovered": 1,
+      "simulation_started": 1,
+      "simulation_terminated": 1,
+      "tick_started": 6
+    },
+    "reconciles": {
+      "charging": true,
+      "deadlocks": true,
+      "delivered": true,
+      "faults": true,
+      "orders": true,
+      "recoveries": true,
+      "undelivered": true
+    },
+    "report": {
+      "active_orders": [],
+      "average_delivery_time_by_robot_type": {
+        "EcoRobot": 5.0
+      },
+      "charging_events": 0,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered_orders": 1,
+      "drone_scans": 0,
+      "effective_seed": 42,
+      "faults_processed": 1,
+      "faults_recovered": 1,
+      "final_robots": [
+        {
+          "battery": 79.0,
+          "position": [
+            0,
+            0
+          ],
+          "robot_id": "eco-1",
+          "state": "idle",
+          "type": "EcoRobot"
+        }
+      ],
+      "pending_orders": [],
+      "random_faults": 1,
+      "scanned_cells": 0,
+      "scenario_name": "seeded-random-fault-recovery",
+      "scheduled_faults": 0,
+      "termination_reason": "all_orders_delivered",
+      "total_orders": 1,
+      "total_ticks": 6,
+      "undelivered_orders": 0
+    },
+    "scenario": "scenarios/seeded_random_fault_recovery.json",
+    "statistics": {
+      "charging_events": 0,
+      "deadlocks_detected": 0,
+      "deadlocks_resolved": 0,
+      "deadlocks_unresolved": 0,
+      "delivered_orders": 1,
+      "drone_scans": 0,
+      "faults_processed": 1,
+      "faults_recovered": 1,
+      "random_faults": 1,
+      "scanned_cells": 0,
+      "scenario_name": "seeded-random-fault-recovery",
+      "scheduled_faults": 0,
+      "termination_reason": "all_orders_delivered",
+      "total_orders": 1,
+      "total_ticks": 6,
+      "undelivered_orders": 0
+    }
+  }
+]
