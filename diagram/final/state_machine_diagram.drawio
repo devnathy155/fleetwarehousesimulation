@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-26T00:00:00.000Z" agent="Phase16B manual UML reconciliation" version="24.7.17">
+  <diagram id="phase16b-state" name="Robot State Machine">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" page="1" pageWidth="1169" pageHeight="827" background="#ffffff">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="s_start" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1"><mxGeometry x="530" y="30" width="30" height="30" as="geometry"/></mxCell>
+        <mxCell id="s_idle" value="IDLE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="480" y="100" width="130" height="50" as="geometry"/></mxCell>
+        <mxCell id="s_pick" value="PICKING" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="270" y="230" width="140" height="50" as="geometry"/></mxCell>
+        <mxCell id="s_deliver" value="DELIVERING" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="480" y="230" width="140" height="50" as="geometry"/></mxCell>
+        <mxCell id="s_wait" value="WAITING" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#b7a000;" vertex="1" parent="1"><mxGeometry x="720" y="230" width="140" height="50" as="geometry"/></mxCell>
+        <mxCell id="s_seek" value="SEEKING_CHARGE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="700" y="390" width="170" height="50" as="geometry"/></mxCell>
+        <mxCell id="s_charge" value="CHARGING" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="480" y="390" width="140" height="50" as="geometry"/></mxCell>
+        <mxCell id="s_fault" value="FAULTED" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1"><mxGeometry x="250" y="390" width="140" height="50" as="geometry"/></mxCell>
+        <mxCell id="s_end" value="Simulation termination (engine outcome)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1"><mxGeometry x="450" y="700" width="230" height="50" as="geometry"/></mxCell>
+        <mxCell id="st1" style="endArrow=classic;html=1;" edge="1" parent="1" source="s_start" target="s_idle"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st2" value="pending order / assign_order" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_idle" target="s_pick"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st3" value="at pickup / start_order, package pickup" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_pick" target="s_deliver"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st4" value="request_move == True / one authorised step" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_pick" target="s_pick"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st5" value="request_move == False / wait edge" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_pick" target="s_wait"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st6" value="request_move == True / one authorised step" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_deliver" target="s_deliver"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st7" value="at delivery / mark_delivered, release order" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_deliver" target="s_idle"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st8" value="movement conflict / retry or deadlock yield" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_deliver" target="s_wait"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st9" value="low battery / requeue order, select dock" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_pick" target="s_seek"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st10" value="low battery / requeue order, select dock" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_deliver" target="s_seek"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st11" value="dock unavailable / remain waiting" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_wait" target="s_wait"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st12" value="dock selected / reserve and travel" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_seek" target="s_seek"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st13" value="dock reached / start_charging" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_seek" target="s_charge"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st14" value="charge tick incomplete / apply charging rate" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_charge" target="s_charge"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st15" value="battery == 100 / release dock, set IDLE" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_charge" target="s_idle"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st16" value="[another robot needs dock] / depart_charging_dock(...)" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_idle" target="s_idle"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st17" value="scheduled or seeded random fault / report_fault" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_idle" target="s_fault"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st18" value="fault during task / requeue if owned" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_pick" target="s_fault"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st19" value="fault during task / requeue if owned" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_deliver" target="s_fault"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st20" value="configured recovery / recover_from_fault" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_fault" target="s_idle"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st21" value="recovery but battery below threshold" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_fault" target="s_wait"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="st22" value="unresolvable deadlock / terminate" style="endArrow=classic;html=1;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="s_wait" target="s_end"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
